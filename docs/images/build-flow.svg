@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title description">
+<title id="title">Memory Villa · 离线构建与导出 / Build and export</title>
+<desc id="description">Python builds Windbell.html and Studio.html from shared code and assets. Studio adds personal content to the game in the browser and saves a standalone HTML file.</desc>
+<defs>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#98633a"/></marker>
+  <style>
+    text{font-family:'Segoe UI','Microsoft YaHei',sans-serif;fill:#1a4740;text-anchor:middle}
+    .zone{font:700 19px 'Segoe UI','Microsoft YaHei',sans-serif;letter-spacing:2px}
+    .label{font-size:23px;font-weight:600}
+    .sub{font-size:20px;fill:#54655e}
+    .file{font:700 26px Georgia,serif}
+    .light{fill:#fff6dd}
+    .edge{fill:none;stroke:#98633a;stroke-width:2.5;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1200" height="400" rx="16" fill="#fbf6e9"/>
+<path d="M838 0V400" stroke="#d2b58f" stroke-dasharray="6 6" stroke-width="2"/>
+<text class="zone" x="423" y="47">01　构建  /  PYTHON BUILD</text>
+<text class="zone" x="1016" y="47">02　浏览器  /  BROWSER</text>
+<g fill="#fffdf5" stroke="#d3bb95" stroke-width="2">
+  <rect x="27" y="146" width="226" height="135" rx="12"/>
+  <rect x="543" y="82" width="252" height="109" rx="12"/>
+  <rect x="543" y="235" width="252" height="109" rx="12"/>
+  <rect x="881" y="82" width="288" height="109" rx="12"/>
+</g>
+<g fill="#1a4740">
+  <rect x="306" y="159" width="169" height="109" rx="12"/>
+  <rect x="881" y="235" width="288" height="109" rx="12"/>
+</g>
+<path class="edge" d="M254 214H296"/>
+<path class="edge" d="M475 214H508V136H534"/>
+<path class="edge" d="M508 214V290H534"/>
+<path class="edge" d="M796 290H871"/>
+<path class="edge" d="M1025 192V226"/>
+<text x="140" y="184" class="label">代码与素材</text>
+<text x="140" y="219" class="sub">JS · HTML · CSS</text>
+<text x="140" y="250" class="sub">Scenes · Audio</text>
+<text x="390" y="208" class="file light">build.py</text>
+<text x="390" y="240" class="sub light">Python 3.10+</text>
+<text x="669" y="129" class="file">Windbell.html</text>
+<text x="669" y="163" class="sub">示例游戏 · Play</text>
+<text x="669" y="281" class="file">Studio.html</text>
+<text x="669" y="315" class="sub">制作室 · Create</text>
+<text x="1025" y="128" class="label">照片、信件与音乐</text>
+<text x="1025" y="162" class="sub">Photos · Letters · MP3</text>
+<text x="1025" y="280" class="label light">单文件礼物</text>
+<text x="1025" y="316" class="sub light">One offline HTML file</text>
+</svg>

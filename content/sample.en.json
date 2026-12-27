@@ -1,0 +1,64 @@
+{
+  "title": "Windbell Island",
+  "subtitle": "A letter you can walk into",
+  "recipient": "Che",
+  "sender": "Lan",
+  "welcome": "Welcome to Windbell Island.\nYour first letter is waiting in the red mailbox.",
+  "deskTitle": "Happy Birthday",
+  "deskText": "You once wished for a birthday by the sea.\nI tucked a cake away in the fridge and saved you the best seat on the terrace.\nWhen the sun touches the water, make a wish.",
+  "frameTitle": "One More Year",
+  "frameText": "On our first ferry ride here, you got seasick. I wasn’t much better.\nBack home, neither of us could forget this stretch of sea.\nI’ve bought our tickets again this year.\nRemember the oranges this time.",
+  "questions": {
+    "villa-lock": {
+      "questions": [
+        {
+          "type": "fill",
+          "q": "What color is the mailbox by the steps?",
+          "answer": "red"
+        },
+        {
+          "type": "fill",
+          "q": "What island does the letter welcome you to?",
+          "answer": "Windbell Island"
+        },
+        {
+          "type": "fill",
+          "q": "Who wrote the letter?",
+          "answer": "Lan"
+        }
+      ]
+    },
+    "map-lock": {
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which of these would you use to play badminton?",
+          "options": [
+            "Racket",
+            "Paintbrush",
+            "Guitar",
+            "Umbrella"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "q": "What would you take to the pool?",
+          "options": [
+            "Ice skates",
+            "Sled",
+            "Goggles",
+            "Woolly hat"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "fill",
+          "q": "Listen to the bells. How many chimes do you hear? Enter a number.",
+          "answer": "3",
+          "audio": true
+        }
+      ]
+    }
+  }
+}

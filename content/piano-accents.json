@@ -1,0 +1,10 @@
+[
+  {"time":13.69, "lane":"down"},
+  {"time":17.88, "lane":"up"},
+  {"time":21.29, "lane":"down"},
+  {"time":25.20, "lane":"up"},
+  {"time":34.08, "lane":"right"},
+  {"time":37.85, "lane":"left"},
+  {"time":41.70, "lane":"up"},
+  {"time":45.60, "lane":"left"}
+]

@@ -1,0 +1,10 @@
+/dist/
+/release/
+Memory-Villa-*.html
+__pycache__/
+*.pyc
+*.zip
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,53 @@
+{
+  "villa-lock": {
+    "questions": [
+      {
+        "q": "门口的信箱是什么颜色？（填一个字）",
+        "answer": "红",
+        "type": "fill"
+      },
+      {
+        "q": "信里说，这座小岛叫什么？",
+        "answer": "风铃岛",
+        "type": "fill"
+      },
+      {
+        "q": "给你写信的人是谁？",
+        "answer": "小岚",
+        "type": "fill"
+      }
+    ]
+  },
+  "map-lock": {
+    "questions": [
+      {
+        "q": "哪一样能打羽毛球？",
+        "answer": 0,
+        "type": "choice",
+        "options": [
+          "球拍",
+          "画笔",
+          "吉他",
+          "雨伞"
+        ]
+      },
+      {
+        "q": "泳池边适合带上什么？",
+        "answer": 2,
+        "type": "choice",
+        "options": [
+          "冰鞋",
+          "雪橇",
+          "泳镜",
+          "毛线帽"
+        ]
+      },
+      {
+        "q": "听一听，铃声响了几次？（填数字）",
+        "answer": "3",
+        "type": "fill",
+        "audio": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+Memory Villa · 素材使用条款
+署名　Memory Villa contributors
+
+本条款适用于项目提供且作者有权许可的三维模型、贴图、音频和展示图，包括打包在离线网页中的这些素材。
+
+个人可以出于非商业目的使用和修改这些素材。你可以为此下载项目、构建游戏和使用制作室，也可以分享含有这些素材或其修改版本的完整游戏或礼物。分享时请保留上述署名。直接分享制作室导出的原文件即可保留署名。
+
+单独分发原始或修改后的素材、将其用于商业用途，均需另行取得相应权利人的同意。
+
+程序代码使用 MIT 许可。你自行加入的照片、文字和歌曲由你决定是否分享，请确认你有权分享这些内容。作者无法授予的第三方权利不在本条款范围内。
+
+Memory Villa · Asset terms
+Credit: Memory Villa contributors
+
+These terms cover the 3D models, textures, audio and screenshots supplied with this project, including copies embedded in offline HTML, to the extent that the authors can license them.
+
+You may use and modify these assets for personal, non-commercial purposes. This includes downloading the project, building the game and using Studio. You may share complete games or gifts containing the original or modified assets for those purposes. Keep the credit above when sharing. Studio includes the credit in every exported gift.
+
+Separate distribution of original or modified assets and commercial use of the assets require separate permission from the relevant rights holders.
+
+The program code uses the MIT License. These terms do not cover photos, text or songs you add yourself. Make sure you have permission to share them. No rights held by third parties are granted beyond those the authors can license.

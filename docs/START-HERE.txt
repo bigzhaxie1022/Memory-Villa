@@ -1,0 +1,48 @@
+Memory Villa · 风铃岛来信  |  v1.0.0
+中文 / English
+
+先解压整个 ZIP。用支持 WebGL 2 的桌面版 Chrome 打开 HTML。
+游戏和制作室各自都能独立离线运行，无需安装 Python。
+
+想玩游戏？打开 Windbell.html。
+  第一次来可以选「快速参观」。按 E 打开旅行墙，Esc 返回房间。
+  按 M 打开楼层图，点击地点传送。想从头解谜，选「完整故事」。
+  WASD 移动，方向键或拖动鼠标转向，E 互动，Esc 收起。
+  故事进度保存在当前浏览器。换设备、移动文件或清理浏览器数据后，
+  原进度可能无法读取。
+
+想送礼物？打开 Studio.html。
+  填写称呼与信件，添加照片，设定门锁答案，按需选择音乐。
+  先试玩，再导出。把导出的单个 HTML 发给收礼人即可。
+  制作室不会自动保存。要继续编辑，请在制作室中打开已导出的礼物。
+  照片、答案、信件和整首 MP3（含标签）都可以从礼物中提取。
+  只添加你有权分享、也愿意让收礼人看到的内容。
+
+如果没有画面，请确认已经解压，并用支持 WebGL 2 的电脑浏览器直接
+打开文件。聊天软件的文件预览可能无法运行游戏。
+
+English
+
+Extract the ZIP first. Open either HTML file in desktop Chrome with WebGL 2.
+Each file runs on its own offline. No Python or server is needed.
+
+To play, open Windbell.html and select English.
+  Choose Quick Tour. Press E to open the travel wall and Esc to return.
+  Press M to jump to a room. Choose Full Story to solve the puzzles.
+  Move with WASD, turn with the arrow keys or a mouse drag, and press E
+  to interact. Progress stays in this browser. It may be unavailable after
+  moving the file, changing devices or clearing browser data.
+
+To make a gift, open Studio.html and select English.
+  Write the letters, add photos, set the puzzles and choose music.
+  Playtest, then export. Send the recipient just the exported HTML.
+  Studio has no autosave. Reopen an export in Studio to keep editing.
+  Photos, answers, letters and complete MP3s with tags can be extracted.
+  Include only material you can share and want the recipient to see.
+
+If the screen stays blank, extract the ZIP and open the file directly in
+a desktop browser with WebGL 2. Chat app previews may not run the game.
+
+Memory Villa contributors
+代码 / Code · LICENSE (MIT)
+模型、贴图、音频和展示图 / Models, textures, audio and images · ASSET-LICENSE.txt
